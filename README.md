@@ -1,5 +1,7 @@
 # AI Ping Pong
 
+> Early prototype built in 2020–2021 while learning JavaScript, p5.js, and ml5.js.
+
 A browser-based gesture-controlled Ping Pong game prototype.
 
 ## Overview
